@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Victor Hugo">
+    <meta name="keywords" content="calculadoras , media, imc, celcius, farenheit, temperatura">
+    <meta name="description" content="Calculadoras para o dia a dia ">
+    <title>Calculadoras </title>
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+    <header>
+        <h1>Calculadoras Utilitárias</h1>
+    </header>
+
+    <main>
+        <div class="calculadoras">
+            <h1>Calculadora de IMC</h1>
+            <div class="form-grupo">
+                <label for="peso">PESO(kg)</label>
+                <input type="number" name="#" id="peso" step="0.1" placeholder="ex:80kg">
+            </div>
+
+             <div class="form-grupo">
+                <label for="altura">ALTURA(m)</label>
+                <input type="number" name="#" id="altura" step="0.01" placeholder="ex:1,70m">
+            </div>
+
+            <button class="calcBtn" id="btn-calcular-imc">Calcular Imc</button>
+
+            <div id="resultado">imc é </div>
+
+            <a href="home.html" class="voltar">&larr;voltar🏠 </a>
+
+        </div>
+    </main>
+    <footer>
+        <p>&copy;2026 MBI FUCAPI-Todos os direitos reservados </p>
+        <p>Victor Hugo Valente</p>
+    </footer>
+    <script type="module" src="./JS/controllers/imcController.js"></script>
+    <!-- <script type="module" src="./JS/views/imcView.js"></script> -->
+
+</body>
+</html>

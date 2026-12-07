@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Victor Hugo">
+    <meta name="keywords" content="calculadoras , media, imc, celcius, farenheit, temperatura">
+    <meta name="description" content="Calculadoras para o dia a dia ">
+    <title>Calculadoras </title>
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+    <header>
+        <h1>Calculadoras Utilitárias</h1>
+    </header>
+    <main>
+        <div class="calculadoras">
+            <h2>Calculadora de Média Aritmétca</h2>
+        
+        <!-- for e id é apenas para vincular os dois -->
+
+                <div class="form-grupo">
+                    <label for="nota1">Nota 1:</label>
+                    <input type="number"name="#" id="nota1" placeholder="ex:7,5">
+                    
+                </div>
+
+                <div class="form-grupo">
+                    <label for="nota2">Nota 2:</label>
+                    <input type="number"name="#" id="nota2" placeholder="ex:4,5">  
+                </div>
+
+                <div class="form-grupo">
+                    <label for="nota3">Nota 3:</label>
+                    <input type="number"name="#" id="nota3" placeholder="ex:8,5">  
+                </div>
+
+                <button class="calcBtn" id="btn-calcular-media">Calcular Média</button>
+
+                <div id="resultado">media e</div>
+
+                <a href="home.html" class="voltar">&larr;voltar🏠 </a>
+        </div>
+
+    </main>
+    <footer>
+        <p>&copy;2026 MBI FUCAPI-Todos os direitos reservados </p>
+        <p>Victor Hugo Valente</p>
+    </footer>
+
+    <script type="module" src="./JS/controllers/mediaController.js"></script>
+</body>
+</html>
+
